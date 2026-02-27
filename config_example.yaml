@@ -1,0 +1,29 @@
+# ArXiv Paper Filtering Tool Configuration File
+# RSS Feed Configuration
+rss_feeds:
+  url: "https://papers.cool/arxiv/cs.CV/feed"
+  research_areas: [
+        "视觉语言模型 (Vision-Language Models, VLMs)",
+        "视觉推理思维链 (Visual Chain-of-Thought Reasoning, VCoT)",
+        "增强视觉语言模型的视觉能力，降低语言偏见 (Enhancing Visual Capabilities & Reducing Language Bias)"
+    ]
+
+# OpenAI API Configuration
+openai:
+  api_key: "*****************************"
+  base_url: "https://api.siliconflow.cn/v1"
+  model: "deepseek-ai/DeepSeek-V3.2"
+
+# Email Configuration
+email:
+  smtp_server: "smtp.163.com"
+  smtp_port: 465
+  sender_email: "**********@163.com"
+  sender_password: "*****************************"
+  recipient_email: "**********@qq.com"
+
+# Paper Filtering Configuration
+paper_filter:
+  top_k: 10
+  save_to_file: true
+  schedule_time: "10:00"

@@ -1,0 +1,27 @@
+# ArXiv Paper Filtering Tool Configuration File
+# RSS Feed Configuration
+rss_feeds:
+  url: ""
+  research_areas: [
+        
+    ]
+
+# OpenAI API Configuration
+openai:
+  api_key: ""
+  base_url: ""
+  model: ""
+
+# Email Configuration
+email:
+  smtp_server: ""
+  smtp_port: 
+  sender_email: ""
+  sender_password: ""
+  recipient_email: ""
+
+# Paper Filtering Configuration
+paper_filter:
+  top_k: 
+  save_to_file: 
+  schedule_time: 
